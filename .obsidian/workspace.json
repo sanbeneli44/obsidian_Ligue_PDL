@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "34177706395b85dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "21b9d943fb824119",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a82480204c583e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO List Board.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO List Board"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d0ba59e2b544cbf",
+    "type": "split",
+    "children": [
+      {
+        "id": "4b71f069ab51a3c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0114fcaa8b3b6895",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "33ba15b8398c9861",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#PasUrgent",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "1409240602d38516",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "71b835fdfbc2998c",
+    "type": "split",
+    "children": [
+      {
+        "id": "d29d522cf5add41c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cba48254539cd2ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "54f2da1f2414e096",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "04ee106a664a405a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a3445f15d9333cd8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ae2e0c50aa6851f4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "2a82480204c583e5",
+  "lastOpenFiles": [
+    "TODO List.md",
+    "Saint Fiacre/Saint Fiacre.md",
+    "Marco/One to one Marco.md",
+    "Saint Fiacre",
+    "TODO List Board.md",
+    "Comité directeur/Réunion.md",
+    "Comité directeur/Bilan saison 2025-2026.md",
+    "Fédération/Bilan intervention Marco.md",
+    "Comité directeur/Subvention.md",
+    "Frisbeur/Problème créneau.md",
+    "Frisbeur",
+    "Ausic/2026/Réunion 28 avril 2026.md",
+    "Fédération/Réunion ligue fédé.md",
+    "Fédération/AG saison 2024 - 2025.md",
+    "Fédération/Réunion formation 17 juin 2026.md",
+    "Fédération/AG Exceptionnelle 2026.md",
+    "Drajes/Visio.md",
+    "Drajes/Diagnostic financier.md",
+    "Drajes",
+    "Bureau directeur/Réunion.md",
+    "Marco/PSL (gestionnaire de paye).md",
+    "Organisation phase finale.md",
+    "Stage disc golf/Communication avec Mehdi.md",
+    "Stage disc golf",
+    "Bureau directeur",
+    "Mailing list.md",
+    "Ausic/2026",
+    "Ausic",
+    "Marco.md",
+    "Gaelle (16 décembre 2025).md",
+    "Crédit Mutuel/Rendez-vous 5 mars 2026.md",
+    "Fédération",
+    "Important.md",
+    "Crédit Mutuel/Untitled",
+    "Crédit Mutuel",
+    "Rôle Président pendant absence Julien G.md"
+  ]
+}
