@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "34177706395b85dd",
+    "id": "b3a1207cb48c0627",
     "type": "split",
     "children": [
       {
-        "id": "21b9d943fb824119",
+        "id": "1ce00dd5f8edba6e",
         "type": "tabs",
         "children": [
           {
-            "id": "2a82480204c583e5",
+            "id": "7813aa405e7ded71",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO List Board.md",
+                "file": "Bureau directeur/Réunion 2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TODO List Board"
+              "title": "Réunion 2026"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "3d0ba59e2b544cbf",
+    "id": "a4b433a7ee7a6c34",
     "type": "split",
     "children": [
       {
-        "id": "4b71f069ab51a3c4",
+        "id": "c3147548699ad6ae",
         "type": "tabs",
         "children": [
           {
-            "id": "0114fcaa8b3b6895",
+            "id": "f852a86617cc9e16",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,12 +50,12 @@
             }
           },
           {
-            "id": "33ba15b8398c9861",
+            "id": "7238f6822b61ce9a",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#PasUrgent",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -67,13 +67,16 @@
             }
           },
           {
-            "id": "1409240602d38516",
+            "id": "a19ccb2c43013c43",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
-              "title": "Bookmarks"
+              "title": "Signets"
             }
           }
         ]
@@ -83,20 +86,20 @@
     "width": 300
   },
   "right": {
-    "id": "71b835fdfbc2998c",
+    "id": "079a92245e9ef4a1",
     "type": "split",
     "children": [
       {
-        "id": "d29d522cf5add41c",
+        "id": "35bd8d0bab4b3f28",
         "type": "tabs",
         "children": [
           {
-            "id": "cba48254539cd2ae",
+            "id": "9698199d0d8344a7",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "Bureau directeur/Réunion 2026.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,25 +109,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Welcome"
+              "title": "Rétroliens"
             }
           },
           {
-            "id": "54f2da1f2414e096",
+            "id": "45e84f229099540a",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "Bureau directeur/Réunion 2026.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Welcome"
+              "title": "Liens sortants"
             }
           },
           {
-            "id": "04ee106a664a405a",
+            "id": "76a90f148d1c81fd",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -135,11 +138,11 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "Mots-clés"
             }
           },
           {
-            "id": "a3445f15d9333cd8",
+            "id": "8282dc388bd610ff",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -149,22 +152,22 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "Toutes les propriétés"
             }
           },
           {
-            "id": "ae2e0c50aa6851f4",
+            "id": "7c45b16e349ee8ca",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "Bureau directeur/Réunion 2026.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Plan"
             }
           }
         ]
@@ -185,43 +188,16 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "2a82480204c583e5",
+  "active": "f852a86617cc9e16",
   "lastOpenFiles": [
-    "TODO List.md",
-    "Saint Fiacre/Saint Fiacre.md",
-    "Marco/One to one Marco.md",
-    "Saint Fiacre",
-    "TODO List Board.md",
     "Comité directeur/Réunion.md",
-    "Comité directeur/Bilan saison 2025-2026.md",
-    "Fédération/Bilan intervention Marco.md",
-    "Comité directeur/Subvention.md",
-    "Frisbeur/Problème créneau.md",
-    "Frisbeur",
-    "Ausic/2026/Réunion 28 avril 2026.md",
-    "Fédération/Réunion ligue fédé.md",
-    "Fédération/AG saison 2024 - 2025.md",
-    "Fédération/Réunion formation 17 juin 2026.md",
-    "Fédération/AG Exceptionnelle 2026.md",
-    "Drajes/Visio.md",
-    "Drajes/Diagnostic financier.md",
-    "Drajes",
+    "TODO List Board.md",
+    "Bureau directeur/Réunion 2026.md",
+    "Marco/One to one 2.md",
+    "TODO List.md",
+    "Marco/One to one Marco.md",
     "Bureau directeur/Réunion.md",
-    "Marco/PSL (gestionnaire de paye).md",
-    "Organisation phase finale.md",
-    "Stage disc golf/Communication avec Mehdi.md",
-    "Stage disc golf",
-    "Bureau directeur",
-    "Mailing list.md",
-    "Ausic/2026",
-    "Ausic",
-    "Marco.md",
-    "Gaelle (16 décembre 2025).md",
-    "Crédit Mutuel/Rendez-vous 5 mars 2026.md",
-    "Fédération",
-    "Important.md",
-    "Crédit Mutuel/Untitled",
-    "Crédit Mutuel",
-    "Rôle Président pendant absence Julien G.md"
+    "Ausic/2026/Réunion 28 avril 2026.md",
+    "Julien/Point.md"
   ]
 }

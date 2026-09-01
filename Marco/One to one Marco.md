@@ -9,15 +9,15 @@ Il manque les dates et lieux du disc golf pour envoyer aux clubs
 
 Il faut envoyer par mail avec la liste des clubs
 
-+ [ ] Envoyer calendrier aux clubs 
++ [x] Envoyer calendrier aux clubs ✅ 2026-08-30
 vert: indoor
 bleu: outdoor
 jaune: beach
 encadré: limite inscription
 vert foncé: compétition
-+ [ ] orange disc golf: modifier les dates et ajouter les lieux dans le bas du calendrier, récapitulatif des dates, limites inscriptions et les lieux
-+ [ ] Modifier Date AG selon réponse sondage
-+ [ ] Extraction du contenu au format pdf
++ [x] orange disc golf: modifier les dates et ajouter les lieux dans le bas du calendrier, récapitulatif des dates, limites inscriptions et les lieux ✅ 2026-08-30
++ [x] Modifier Date AG selon réponse sondage ✅ 2026-08-30
++ [x] Extraction du contenu au format pdf ✅ 2026-08-30
 Ultimate ok
 
 ## Livret
@@ -277,7 +277,7 @@ Les premières équipes ont eu des disques en cadeau
 
 ## Mutuelle Vish
 
-+ [/] Contacter la mutuelle pour voir pourquoi Vish est encore associé au contrat ? #Important #Urgent 
++ [x] Contacter la mutuelle pour voir pourquoi Vish est encore associé au contrat ? #Important #Urgent ✅ 2026-08-26
 
 ## Sport adapté
 

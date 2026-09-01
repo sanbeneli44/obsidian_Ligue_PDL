@@ -27,3 +27,7 @@
 + [x] Relire document de cadrage ligue #Important #Urgent ✅ 2026-08-11
 + [ ] Relire livret Exercice junior #Important #PasUrgent 
 + [x] Mettre les dates DG dans agenda saison 2026 - 2027 #Important #Urgent ✅ 2026-08-14
++ [x] Faire sondage stage #Important #Urgent 
+> https://docs.google.com/forms/d/1xcfrHF1ZLslO2r9XAv5Fk6JIhw-5dydUyouCmi9cEPQ/edit
++ [ ] Ramener matériel à la maison des sports #Important #PasUrgent 
++ [ ] Scanner convention Bacus #Important #Urgent 

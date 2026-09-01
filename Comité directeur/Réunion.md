@@ -3,7 +3,7 @@
 
 + [ ] Faire un sondage pour DFEU1, DFEU2, clinique, DFEUI disc golf et disc golf #Important #Urgent Proposition des clubs pour un parcours de 9 trous/18 trous, personne pour former
 + [ ] Voir avec Pablo pour former nos formateurs pour le disc golf
-+ [ ] Mettre plusieurs dates pour l'ag en novembre avant l'AG fédé mardi ou mercredi à 20h
++ [x] Mettre plusieurs dates pour l'ag en novembre avant l'AG fédé mardi ou mercredi à 20h ✅ 2026-08-30
 
 # 02/06/2026
 
